@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri&display=swap');
+
+.container {
+    direction: rtl;
+    padding: 2rem;
+    font-family: 'Amiri', serif;
+    background: linear-gradient(to bottom, #fdf6f0, #f9f4ec);
+    min-height: 100vh;
+    color: #4e342e;
+}
+
+.title {
+    text-align: center;
+    font-size: 2.8rem;
+    color: #6d4c41;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid #a1887f;
+    display: block;
+    padding-bottom: 0.5rem;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #5d4037;
+    margin-bottom: 1.2rem;
+    font-weight: bold;
+}
+
+.quran {
+    background-color: #fff8e1;
+    border: 1px solid #ffe0b2;
+    color: #5d4037;
+    font-size: 1.6rem;
+    text-align: center;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.section {
+    background-color: #ffffff;
+    border: 1px solid #efebe9;
+    border-right: 4px solid #bcaaa4;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    transition: box-shadow 0.3s ease;
+}
+
+.section:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+}
+
+.heading {
+    font-size: 1.4rem;
+    color: #4e342e;
+    margin-bottom: 1rem;
+    border-bottom: 2px dashed #d7ccc8;
+    padding-bottom: 0.3rem;
+}
+
+.list {
+    list-style: square;
+    padding-right: 1.5rem;
+    color: #3e2723;
+    font-size: 1.1rem;
+}
+
+.paragraph {
+    font-size: 1.1rem;
+    color: #3e2723;
+    line-height: 2;
+    margin-bottom: 1rem;
+}
+
+.ayah {
+    background-color: #fff3e0;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 0.8rem;
+    border-right: 4px solid #ffcc80;
+    font-size: 1.1rem;
+    color: #4e342e;
+}
+
+.ayah:hover {
+    background-color: #ffe9ca;
+}
+
+.section:not(:last-child)::after {
+    content: '';
+    display: block;
+    margin: 2rem auto;
+    width: 40%;
+    height: 2px;
+    background: repeating-linear-gradient(
+        to right,
+        #d7ccc8,
+        #d7ccc8 5px,
+        transparent 5px,
+        transparent 10px
+    );
+}
+.heading {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+}
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+.title {
+    font-size: 2.2rem;
+}
+.subtitle {
+    font-size: 1.5rem;
+    }
+.quran {
+    position: relative;
+    background-color: #fff8e1;
+    border: 1px solid #ffe0b2;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Amiri', serif;
+    line-height: 2;
+}
+
+.ayah,
+    .paragraph {
+        font-size: 1rem;
+    }
+}
+
+.ayahNumber {
+    font-size: 0.85rem;
+    color: #a1887f;
+    margin-right: 6px;
+}
